@@ -1,0 +1,8 @@
+:HL["/onewayeducation/_next/static/chunks/1tl4-sv13-5sa.css","style"]
+:HL["/onewayeducation/_next/static/media/068feab4deafcd0f-s.p.0_kz_z3o_slvt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/onewayeducation/_next/static/media/21f08decfa757add-s.p.2sal17m-w0nue.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/onewayeducation/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/onewayeducation/_next/static/media/e76454a67fdf9804-s.p.05ctystkjz-88.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"accessibility-statement","h":96,"c":"$Q2"}]]
+0:{"b":"_QIWv2u8wSSWT6fObo1l4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
